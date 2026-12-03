@@ -1,0 +1,1 @@
+preview-daftar-buku.png adalah pratinjau desain, bukan screenshot aplikasi yang live. Setelah aplikasi dijalankan di XAMPP/Laragon, ganti/tambahkan screenshot asli untuk daftar buku, form tambah, edit, daftar peminjaman, form peminjaman, dan pengembalian.
